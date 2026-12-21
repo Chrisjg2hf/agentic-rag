@@ -1,0 +1,1 @@
+{"exports":[{"front_man":"front_agent","manifest":"../agent-manifest.json","network":"agentic_rag","network_definition":"../agentic_rag.network.json"}],"imports":[],"protocol":"nsdeploy-link/v1"}
