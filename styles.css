@@ -1,0 +1,11 @@
+body{font-family:system-ui,sans-serif;max-width:860px;margin:0 auto;padding:20px;line-height:1.55;color:#17202a;background:#f7f9fc}
+.card{background:#fff;border:1px solid #dbe3ee;border-radius:14px;padding:18px;margin:16px 0}
+form{display:flex;gap:8px}input{flex:1;padding:11px;border:1px solid #b9c6d8;border-radius:9px}
+button{background:#2563eb;color:#fff;border:0;border-radius:9px;padding:11px 16px;cursor:pointer}
+.samples button{background:#e8effc;color:#1d4ed8;margin:0 6px 10px 0;padding:7px 10px}
+#trace{font-size:.9em;color:#475569;margin:14px 0}#trace div{margin:4px 0}
+#answer{background:#eef6ff;border-radius:10px;padding:14px;display:none}
+.chunk{border-left:3px solid #cbd5e1;padding:8px 12px;margin:8px 0;background:#fbfcfe}
+.chunk.highlight{border-color:#f59e0b;background:#fff7e0}
+label{display:block;margin:8px 0}label input{width:100%;box-sizing:border-box;margin-top:4px}
+code{background:#eef2f7;padding:1px 5px;border-radius:5px}

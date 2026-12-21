@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agentic RAG Docs Assistant — Open Agentic Website</title>
+<link rel="stylesheet" href="./styles.css">
+<link rel="agent-manifest" href="./agent-manifest.json"></head>
+<body><header><h1>🤖 Agentic RAG Docs Assistant</h1>
+<p>An open agentic website: a front agent delegates to a retriever and a citation checker, running entirely in your browser over a public demo corpus. Network: <code>agentic_rag</code> · <a href="./agent-manifest.json">agent-manifest.json</a> · <a href="./agentic_rag.network.json">network JSON</a> · <a href="./links.json">links.json</a></p></header>
+<main>
+<section class="card"><h2>Ask the agent network</h2>
+<div class="samples"></div>
+<form id="ask"><input id="q" placeholder="What is chunk overlap and why does it help?" required><button>Ask agents</button></form>
+<div id="trace" aria-live="polite"></div><div id="answer"></div></section>
+<section class="card"><h2>Public demo corpus</h2><div id="corpus">Loading…</div></section>
+<section class="card"><h2>Model settings (optional BYOK)</h2>
+<p>Default: offline extractive answering, no key needed. Or bring your own OpenAI-compatible key — it stays in this browser tab and is sent only to your selected router.</p>
+<label>Base URL <input id="baseUrl" value="https://api.otari.ai/api/v1"></label>
+<label>Model <input id="model" placeholder="model name"></label>
+<label>API key <input id="key" type="password" autocomplete="off" placeholder="optional"></label></section>
+</main><footer>Built for the Open Agentic Web Challenge · MVP Profile 0.3 artifacts published at this origin.</footer>
+<script type="module" src="./app.js"></script></body></html>
