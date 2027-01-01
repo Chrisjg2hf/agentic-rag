@@ -1,1 +1,90 @@
-{"actions":{"agentTools":["search_docs","get_chunk","list_sources","verify_citation","highlight_source"],"module":"./site-actions.js","version":1},"allowed_peers":[],"brand":"Agentic RAG Docs Assistant","deployment":{"browser_mock":true,"direct_byok":true,"direct_mcp_requires_cors":true,"mode":"static","public_mcp_facade":false,"self_contained_runtime":true},"linking":{"exports":[{"aliases":["agentic_rag","front_agent"],"front_man":"front_agent","network":"agentic_rag","url":"agentic_rag"}],"imports":[],"link_updates":{"mode":"browser-local"},"protocol":"nsdeploy-link/v1"},"llm_router":{"base_url":"https://api.otari.ai/api/v1","byok_router":"https://api.otari.ai/api/v1","mock":true,"note":"Default mode is offline extractive answering in the browser; visitors may optionally bring their own OpenAI-compatible key (BYOK). Keys stay in the browser."},"networks":[{"description":"Multi-agent document Q&A: a front agent delegates to a retriever and a citation checker over a public demo corpus, entirely in the browser.","front_man":"front_agent","hocon":"./agentic_rag.network.json","name":"agentic_rag","sample_queries":["What is chunk overlap and why does it help?","How are bad files handled during loading?","Which file formats are supported and how are PDF citations kept?"],"tags":["agentified-website","rag","research-assistant"]}],"peer_policy":{"deny_origins":[],"mode":"closed","note":"No peer sites are contacted by default."},"theme":{"primary":"#2563eb"}}
+{
+  "actions": {
+    "agentTools": [
+      "search_docs",
+      "get_chunk",
+      "list_sources",
+      "verify_citation",
+      "highlight_source"
+    ],
+    "module": "./site-actions.js",
+    "version": 1
+  },
+  "allowed_peers": [
+    "https://deadline-desk-agent.pages.dev",
+    "https://elegant-heliotrope-4480ab.netlify.app",
+    "https://jdz-green.github.io"
+  ],
+  "brand": "Agentic RAG Docs Assistant",
+  "deployment": {
+    "browser_mock": true,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "mode": "static",
+    "public_mcp_facade": false,
+    "self_contained_runtime": true
+  },
+  "linking": {
+    "exports": [
+      {
+        "aliases": [
+          "agentic_rag",
+          "front_agent"
+        ],
+        "front_man": "front_agent",
+        "network": "agentic_rag",
+        "url": "agentic_rag"
+      }
+    ],
+    "imports": [
+      {
+        "alias": "deadline_desk",
+        "url": "https://deadline-desk-agent.pages.dev/deadline_desk"
+      },
+      {
+        "alias": "sage_garden",
+        "url": "https://elegant-heliotrope-4480ab.netlify.app/sage_garden"
+      },
+      {
+        "alias": "bounty_desk",
+        "url": "https://jdz-green.github.io/bounty-desk/"
+      }
+    ],
+    "link_updates": {
+      "mode": "browser-local"
+    },
+    "protocol": "nsdeploy-link/v1"
+  },
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "byok_router": "https://api.otari.ai/api/v1",
+    "mock": true,
+    "note": "Default mode is offline extractive answering in the browser; visitors may optionally bring their own OpenAI-compatible key (BYOK). Keys stay in the browser."
+  },
+  "networks": [
+    {
+      "description": "Multi-agent document Q&A: a front agent delegates to a retriever and a citation checker over a public demo corpus, entirely in the browser.",
+      "front_man": "front_agent",
+      "hocon": "./agentic_rag.network.json",
+      "name": "agentic_rag",
+      "sample_queries": [
+        "What is chunk overlap and why does it help?",
+        "How are bad files handled during loading?",
+        "Which file formats are supported and how are PDF citations kept?"
+      ],
+      "tags": [
+        "agentified-website",
+        "rag",
+        "research-assistant"
+      ]
+    }
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls only the partner sites in allowed_peers (Deadline Desk, Sage Garden, Bounty Desk), after the visitor agrees on a consent card, plus page-local actions. No private data is shared; peer requests carry only the visitor's public question."
+  },
+  "theme": {
+    "primary": "#2563eb"
+  }
+}

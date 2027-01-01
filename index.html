@@ -15,5 +15,7 @@
 <label>Base URL <input id="baseUrl" value="https://api.otari.ai/api/v1"></label>
 <label>Model <input id="model" placeholder="model name"></label>
 <label>API key <input id="key" type="password" autocomplete="off" placeholder="optional"></label></section>
+<section class="card"><h2>Connected agents</h2>
+<p>This site declares consent-gated connections to complementary open agentic websites in its <a href="./agent-manifest.json">manifest</a> and <a href="./links.json">links.json</a>: <a href="https://deadline-desk-agent.pages.dev/deadline_desk">Deadline Desk</a> (contest deadlines), <a href="https://elegant-heliotrope-4480ab.netlify.app/sage_garden">Sage Garden</a> (grounded, cited wisdom), and <a href="https://jdz-green.github.io/bounty-desk/">Bounty Desk</a> (open bounties). No peer is contacted by default: a conforming runtime asks the visitor to agree on a consent card first, and only the visitor's public question is shared — never private data or API keys.</p></section>
 </main><footer>Built for the Open Agentic Web Challenge · MVP Profile 0.3 artifacts published at this origin.</footer>
 <script type="module" src="./app.js"></script></body></html>
