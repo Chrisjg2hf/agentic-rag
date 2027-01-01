@@ -1,1 +1,25 @@
-{"exports":[{"front_man":"front_agent","manifest":"../agent-manifest.json","network":"agentic_rag","network_definition":"../agentic_rag.network.json"}],"imports":[],"protocol":"nsdeploy-link/v1"}
+{
+  "exports": [
+    {
+      "front_man": "front_agent",
+      "manifest": "../agent-manifest.json",
+      "network": "agentic_rag",
+      "network_definition": "../agentic_rag.network.json"
+    }
+  ],
+  "imports": [
+    {
+      "alias": "deadline_desk",
+      "url": "https://deadline-desk-agent.pages.dev/deadline_desk"
+    },
+    {
+      "alias": "sage_garden",
+      "url": "https://elegant-heliotrope-4480ab.netlify.app/sage_garden"
+    },
+    {
+      "alias": "bounty_desk",
+      "url": "https://jdz-green.github.io/bounty-desk/"
+    }
+  ],
+  "protocol": "nsdeploy-link/v1"
+}
